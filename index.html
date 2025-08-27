@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>深入探索法国 — Explore France</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+
+  <!-- NAV -->
+  <header class="navwrap">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="flag">🇫🇷</span>
+        <strong>Explore France</strong>
+      </div>
+
+      <nav class="nav" aria-label="主导航">
+        <a href="#hero">首页</a>
+        <a href="#geo">地理</a>
+        <a href="#history">历史</a>
+        <a href="#culture">文化 · 艺术</a>
+        <a href="#attractions">景点</a>
+        <a href="#food">美食 · 葡萄酒</a>
+        <a href="#festivals">节日</a>
+        <a href="#facts">小知识</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="themeToggle" class="icon-btn" title="切换深色/浅色">🌗</button>
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+      <a href="#geo">地理</a>
+      <a href="#history">历史</a>
+      <a href="#culture">文化 · 艺术</a>
+      <a href="#attractions">景点</a>
+      <a href="#food">美食 · 葡萄酒</a>
+      <a href="#festivals">节日</a>
+      <a href="#facts">小知识</a>
+    </div>
+  </header>
+
+  <!-- HERO: Carousel -->
+  <section id="hero" class="hero">
+    <div class="carousel" aria-roledescription="carousel">
+      <button class="carousel-btn prev" aria-label="上一张">◀</button>
+      <div class="slides">
+        <!-- slide 1 -->
+        <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=80')">
+          <div class="slide-caption">
+            <h1>欢迎来到法国</h1>
+            <p>艺术、历史与美食的国度 — 深入探索法兰西</p>
+            <a class="btn" href="#geo">开始探索</a>
+          </div>
+        </div>
+        <!-- slide 2 -->
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1657658539188-b24adc9eb855?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDM0fHx8ZW58MHx8fHx8&ixlib=rb-4.0.3&q=60&w=3000&auto=format&fit=crop&w=1600&q=80')">
+          <div class="slide-caption">
+            <h1>巴黎 — 城市与文化</h1>
+            <p>卢浮宫、塞纳河与世界级博物馆</p>
+            <a class="btn" href="#culture">了解文化</a>
+          </div>
+        </div>
+        <!-- slide 3 -->
+        <div class="slide" style="background-image:url('https://deih43ym53wif.cloudfront.net/lavender-provence-shutterstock_83703190_53a8f28943.jpeg?auto=format&fit=crop&w=1600&q=80')">
+          <div class="slide-caption">
+            <h1>普罗旺斯与蔚蓝海岸</h1>
+            <p>薰衣草田与地中海阳光</p>
+            <a class="btn" href="#attractions">知晓景点</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-btn next" aria-label="下一张">▶</button>
+      <div class="dots" aria-hidden="false"></div>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <!-- GEO -->
+    <article id="geo" class="panel fade">
+      <div class="panel-grid">
+        <div class="panel-media">
+          <img data-src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80" alt="法国海岸线" class="lazy">
+          <img data-src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80" alt="阿尔卑斯山" class="lazy">
+        </div>
+        <div class="panel-body">
+          <h2>地理概况</h2>
+          <p>法国（法兰西共和国）位于西欧，国土被称为“六边形”，面积约 55 万平方公里。它由本土 13 个大区（metropolitan）与若干海外大区组成。地形多样：阿尔卑斯与比利牛斯山脉、中央高原、巴黎盆地、地中海沿岸与大西洋海岸线。</p>
+          <p>气候覆盖海洋性、温带大陆性与地中海型。河流诸如塞纳、卢瓦尔、罗讷和加龙对农业、工业与城市发展极为重要。海外地区（如瓜德罗普、留尼汪）扩展了法国的全球影响力。</p>
+          <ul class="facts-list">
+            <li><strong>首都：</strong>巴黎（Paris）</li>
+            <li><strong>官方语言：</strong>法语</li>
+            <li><strong>面积（近似）：</strong>543,940 km²（不含海外领地）</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- HISTORY -->
+    <article id="history" class="panel fade">
+      <div class="panel-grid reverse">
+        <div class="panel-media">
+          <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=1400&q=80" alt="凡尔赛宫">
+          <img src="https://plus.unsplash.com/premium_photo-1664475023804-22236fbc8a69?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cm9tYW4lMjBydWluc3xlbnwwfHwwfHx8MA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000&auto=format&fit=crop&w=1400&q=80" alt="法国南部古罗马遗迹">
+
+        </div>
+        <div class="panel-body">
+          <h2>历史精要</h2>
+          <p>法国的历史始于凯尔特高卢民族，随后成为罗马行省。中世纪形成封建王权，卡佩王朝奠定后续王室制度。1789 年的法国大革命是现代民族国家与公民权利的重要里程碑，提出“自由、平等、博爱”。</p>
+          <p>19 世纪以拿破仑时期为重要转折；20 世纪法国经历两次世界大战并参与建立多边机构（联合国、欧盟）。当代法国为第五共和国体制（1958 起），在文化、科技与外交上仍具重要影响力。</p>
+          <div class="timeline">
+            <div><span>公元前</span><small>高卢与罗马</small></div>
+            <div><span>1789</span><small>法国大革命</small></div>
+            <div><span>1804</span><small>拿破仑称帝</small></div>
+            <div><span>1958</span><small>第五共和国成立</small></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CULTURE -->
+    <article id="culture" class="panel fade">
+      <div class="panel-grid">
+        <div class="panel-media">
+          <img data-src="https://images.unsplash.com/photo-1506354666786-959d6d497f1a?auto=format&fit=crop&w=1400&q=80" alt="卢浮宫" class="lazy">
+          <img data-src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1400&q=80" alt="巴黎街头艺术" class="lazy">
+        </div>
+        <div class="panel-body">
+          <h2>文化与艺术</h2>
+          <p>法国长期在文学、哲学、绘画与电影方面引领潮流。印象派、现实主义等流派在这里孕育；卢梭、伏尔泰等思想家推动启蒙运动；当代法国电影与香颂（chanson）仍在全球文化圈广泛传播。</p>
+          <p>巴黎时装周与高级定制让法国成为时尚殿堂；美术馆、剧院与街头文化共同构成多层次的艺术生态。</p>
+          <div class="mini-grid">
+            <div class="mini">
+              <h4>文学</h4>
+              <p>雨果、巴尔扎克、普鲁斯特等构成法国文学丰碑。</p>
+            </div>
+            <div class="mini">
+              <h4>视觉艺术</h4>
+              <p>莫奈、德加、雷诺瓦等印象派大师影响深远。</p>
+            </div>
+            <div class="mini">
+              <h4>时尚</h4>
+              <p>香奈儿、迪奥等品牌定义了高级定制（Haute Couture）。</p>
+            </div>
+            <div class="mini">
+              <h4>电影</h4>
+              <p>法国新浪潮代表导演改变了影史叙事面貌。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ATTRACTIONS -->
+    <article id="attractions" class="panel fade">
+      <h2>精华景点精选</h2>
+      <div class="cards-grid">
+        <div class="card-spot">
+          <img data-src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?auto=format&fit=crop&w=900&q=80" alt="埃菲尔铁塔" class="lazy">
+          <h3>埃菲尔铁塔（Paris）</h3>
+          <p>巴黎地标，夜间灯光秀与塞纳河游船构成经典巴黎视觉。</p>
+        </div>
+        <div class="card-spot">
+          <img data-src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=900&q=80" alt="普罗旺斯薰衣草" class="lazy">
+          <h3>普罗旺斯（Provence）</h3>
+          <p>薰衣草田、古村落与阳光金色田景是摄影与体验的热门选择。</p>
+        </div>
+        <div class="card-spot">
+          <img data-src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="尼斯海滩" class="lazy">
+          <h3>蔚蓝海岸（Côte d'Azur）</h3>
+          <p>尼斯、戛纳、摩纳哥等地拥有优质海滨度假与影展文化。</p>
+        </div>
+        <div class="card-spot">
+          <img data-src="https://www.travelblissnow.com/wp-content/uploads/2021/07/Loire-Chambord.jpg?auto=format&fit=crop&w=900&q=80" alt="卢瓦尔河城堡" class="lazy">
+          <h3>卢瓦尔河谷（Loire）</h3>
+          <p>城堡群、葡萄园与历史悠久的庄园景观。</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- FOOD -->
+    <article id="food" class="panel fade">
+      <div class="panel-grid reverse">
+        <div class="panel-media">
+          <img src="https://images.unsplash.com/photo-1634560604992-7784a29bc419?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFjYXJvb258ZW58MHx8MHx8fDA%3D&ixlib=rb-4.1.0&q=60&w=3000">
+          <img data-src="https://images.unsplash.com/photo-1566331551467-0dc72cc80ec0?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZnJhbmNlJTIwd2luZXxlbnwwfHwwfHx8MA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000" alt="葡萄园" class="lazy">
+        </div>
+        <div class="panel-body">
+          <h2>美食与葡萄酒</h2>
+          <p>法国饮食文化被列入联合国非物质文化遗产，注重季节性与地域性。经典菜式有：洋葱汤、蜗牛、鹅肝、布尔吉尼翁炖牛肉、可丽饼等。甜点如马卡龙、可丽露、千层酥闻名。</p>
+          <p>葡萄酒产区多样：波尔多（Bordeaux）以混酿闻名；勃艮第（Burgundy）以黑比诺与霞多丽高端单品著称；香槟（Champagne）产区则出产世界顶级起泡酒。</p>
+          <div class="food-grid">
+            <div><strong>代表酒庄：</strong><br>Bordeaux、Château Margaux、Domaine de la Romanée-Conti</div>
+            <div><strong>代表奶酪：</strong><br>Camembert、Roquefort、Comté</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- FESTIVALS -->
+    <article id="festivals" class="panel fade">
+      <div class="panel-grid">
+        <div class="panel-media">
+          <img data-src="https://i0.wp.com/myparisianlife.com/wp-content/uploads/2021/07/joe-desousa-XC4ApseqQFw-unsplash-scaled.jpg?fit=2560%2C1725&ssl=1&auto=format&fit=crop&w=1400&q=80" alt="节日庆典" class="lazy">
+          <img data-src="https://www.france-justforyou.com/sites/default/files/wysiwyg/culture_festival_-_summer_festivals_in_france.jpg" alt="戛纳电影节" class="lazy">
+        </div>
+        <div class="panel-body">
+          <h2>节日与活动</h2>
+          <p>法国的公共节日与民间活动丰富：7 月 14 日巴士底日（国庆）阅兵与烟火；戛纳电影节为全球影坛盛事；巴黎时装周、音乐节（Fête de la Musique）以及地区性的葡萄收获节（Vendanges）都是文化体验的高点。</p>
+          <ul class="facts-list">
+            <li><strong>巴士底日：</strong>国庆，阅兵与庆典</li>
+            <li><strong>戛纳电影节：</strong>国际电影与产业交流重镇</li>
+            <li><strong>巴黎时装周：</strong>国际时尚界的风向标</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- FACTS -->
+    <article id="facts" class="panel fade">
+      <h2>实用小知识</h2>
+      <div class="facts-grid">
+        <div class="fact">
+          <h4>签证与通行</h4>
+          <p>短期旅游需查看申根签证政策；欧盟/申根区国家入境程序最为便利。</p>
+        </div>
+        <div class="fact">
+          <h4>货币</h4>
+          <p>使用欧元（EUR），城市与旅游区刷卡普及，但乡村现金仍常用。</p>
+        </div>
+        <div class="fact">
+          <h4>交通</h4>
+          <p>法国高铁（TGV）网络发达，城际与区域连接方便；租车适合探索乡村与葡萄园。</p>
+        </div>
+        <div class="fact">
+          <h4>最佳访问季节</h4>
+          <p>春秋季（4-6 月、9-10 月）气候宜人，游客相对较少；夏季适合海滨度假。</p>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+    <button id="lbClose" class="lb-close" aria-label="关闭">✕</button>
+    <img id="lbImage" src="" alt="">
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="toTop" class="to-top" title="回到顶部">↑</button>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2025 Explore France — 设计示例（图片示例来自 Unsplash）</div>
+      <div class="small">如需把此页面转换为可部署主题（Next.js/Vite/静态站），我可以帮你拆分与优化资源。</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
